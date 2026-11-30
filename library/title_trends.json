@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 09:17",
+  "updated": "2026-11-30 10:10",
   "keywords": [
     "혈당",
     "혈당 스파이크",
@@ -16,14 +16,34 @@
   ],
   "hot_by_views_per_day": [
     {
+      "id": "YHvJSHu6BTI",
+      "keyword": "혈당",
+      "title": "딸이 이곳만 오면 혈당이 떨어진다는 엄마",
+      "channel": "밈튜브",
+      "published": "2026-11-29",
+      "seconds": 23,
+      "views": 578186,
+      "views_per_day": 906244
+    },
+    {
       "id": "fm6IkZT9KvI",
       "keyword": "혈관 건강",
       "title": "양파보다 훨씬 강력하게 혈관 노폐물을 배출하고 염증까지 싹 잡아주는 '혈관 청소 반찬 3가지 #시니어건강 #건강정보",
       "channel": "바바라핵팁",
       "published": "2026-11-13",
       "seconds": 164,
-      "views": 3719103,
-      "views_per_day": 234869
+      "views": 3826180,
+      "views_per_day": 226784
+    },
+    {
+      "id": "j0R8ZAdDqWY",
+      "keyword": "혈관 건강",
+      "title": "뇌졸중 사망률이 줄어든 진짜 소름돋는 이유",
+      "channel": "쇼츠가즈아",
+      "published": "2026-11-29",
+      "seconds": 95,
+      "views": 121863,
+      "views_per_day": 178103
     },
     {
       "id": "IUIgfBF4_qU",
@@ -32,18 +52,8 @@
       "channel": "인생보물창고",
       "published": "2026-11-23",
       "seconds": 7,
-      "views": 565887,
-      "views_per_day": 97153
-    },
-    {
-      "id": "tDfAU7ZIgrI",
-      "keyword": "중년 건강 습관",
-      "title": "평생 내 발로 걸으려면 꼭 고쳐야 할 운동 습관 10가지  #걷기운동 #노년건강 #시니어건강 #하체근력 #관절건강 #건강습관 #중년건강",
-      "channel": "인생 조언",
-      "published": "2026-11-27",
-      "seconds": 6,
-      "views": 96335,
-      "views_per_day": 90528
+      "views": 579299,
+      "views_per_day": 84429
     },
     {
       "id": "1fm043q84Rw",
@@ -52,18 +62,8 @@
       "channel": "유한양행 와이즈바이옴",
       "published": "2026-09-17",
       "seconds": 16,
-      "views": 5673493,
-      "views_per_day": 77767
-    },
-    {
-      "id": "D5V4oA48jac",
-      "keyword": "혈당",
-      "title": "아침에 공복 커피, 혈당 폭발시킨다… 50초 안에 설명하기",
-      "channel": "꽉TV",
-      "published": "2026-11-18",
-      "seconds": 66,
-      "views": 831728,
-      "views_per_day": 75530
+      "views": 5730981,
+      "views_per_day": 77454
     },
     {
       "id": "exzOwxztObs",
@@ -72,8 +72,18 @@
       "channel": "조이키토",
       "published": "2026-11-16",
       "seconds": 81,
-      "views": 904842,
-      "views_per_day": 74403
+      "views": 983873,
+      "views_per_day": 74547
+    },
+    {
+      "id": "D5V4oA48jac",
+      "keyword": "혈당",
+      "title": "아침에 공복 커피, 혈당 폭발시킨다… 50초 안에 설명하기",
+      "channel": "꽉TV",
+      "published": "2026-11-18",
+      "seconds": 66,
+      "views": 838761,
+      "views_per_day": 69615
     },
     {
       "id": "8YeIAVLKx4I",
@@ -82,8 +92,18 @@
       "channel": "바바라핵팁",
       "published": "2026-11-19",
       "seconds": 145,
-      "views": 665860,
-      "views_per_day": 67702
+      "views": 687337,
+      "views_per_day": 63222
+    },
+    {
+      "id": "tDfAU7ZIgrI",
+      "keyword": "중년 건강 습관",
+      "title": "평생 내 발로 걸으려면 꼭 고쳐야 할 운동 습관 10가지  #걷기운동 #노년건강 #시니어건강 #하체근력 #관절건강 #건강습관 #중년건강",
+      "channel": "인생 조언",
+      "published": "2026-11-27",
+      "seconds": 6,
+      "views": 121537,
+      "views_per_day": 57853
     },
     {
       "id": "DfQ5kp7fSFU",
@@ -92,18 +112,8 @@
       "channel": "지혜人TV",
       "published": "2026-11-16",
       "seconds": 6,
-      "views": 652021,
-      "views_per_day": 51133
-    },
-    {
-      "id": "Mq-KLznXzvs",
-      "keyword": "혈당",
-      "title": "밥 먹고 바로 마시는 커피, 췌장 다 망가집니다! 혈당·콜레스테롤 잡는 똑똑한 식후 커피 섭취법 3가지 #커피 #혈당관리 #당뇨 #혈당스파이크 #식후커피",
-      "channel": "김소형채널H",
-      "published": "2026-11-18",
-      "seconds": 128,
-      "views": 500499,
-      "views_per_day": 49817
+      "views": 682826,
+      "views_per_day": 49523
     },
     {
       "id": "3Mzrc1ixKnc",
@@ -112,8 +122,18 @@
       "channel": "Neal K. Shah",
       "published": "2026-10-29",
       "seconds": 139,
-      "views": 1503152,
-      "views_per_day": 49535
+      "views": 1511845,
+      "views_per_day": 48176
+    },
+    {
+      "id": "Mq-KLznXzvs",
+      "keyword": "혈당",
+      "title": "밥 먹고 바로 마시는 커피, 췌장 다 망가집니다! 혈당·콜레스테롤 잡는 똑똑한 식후 커피 섭취법 3가지 #커피 #혈당관리 #당뇨 #혈당스파이크 #식후커피",
+      "channel": "김소형채널H",
+      "published": "2026-11-18",
+      "seconds": 128,
+      "views": 522672,
+      "views_per_day": 47158
     },
     {
       "id": "cT2hJw1cA7I",
@@ -122,18 +142,8 @@
       "channel": "인생보물창고",
       "published": "2026-11-25",
       "seconds": 118,
-      "views": 164320,
-      "views_per_day": 47780
-    },
-    {
-      "id": "ENu61yYbTPE",
-      "keyword": "혈당 스파이크",
-      "title": "밥 안줄여도 삭후 혈당 낮추는 의외의 비결 5가지 #시니어건강 #건강정보",
-      "channel": "바바라핵팁",
-      "published": "2026-11-25",
-      "seconds": 164,
-      "views": 178521,
-      "views_per_day": 46551
+      "views": 198872,
+      "views_per_day": 44433
     },
     {
       "id": "GJvj0o6kod4",
@@ -142,8 +152,8 @@
       "channel": "푸드픽",
       "published": "2026-11-08",
       "seconds": 7,
-      "views": 950442,
-      "views_per_day": 45870
+      "views": 954132,
+      "views_per_day": 43854
     },
     {
       "id": "Kzm9UdOONak",
@@ -152,8 +162,28 @@
       "channel": "엄마TV",
       "published": "2026-11-18",
       "seconds": 8,
-      "views": 455171,
-      "views_per_day": 43128
+      "views": 494498,
+      "views_per_day": 42664
+    },
+    {
+      "id": "ENu61yYbTPE",
+      "keyword": "혈당 스파이크",
+      "title": "밥 안줄여도 삭후 혈당 낮추는 의외의 비결 5가지 #시니어건강 #건강정보",
+      "channel": "바바라핵팁",
+      "published": "2026-11-25",
+      "seconds": 164,
+      "views": 199144,
+      "views_per_day": 40878
+    },
+    {
+      "id": "YbqysAt6i3A",
+      "keyword": "혈당",
+      "title": "혈당·체중 관리에 관심 있다면 이것부터 먹어보세요 😳 #건강간식 #식단관리  #레시피",
+      "channel": "맛도리팸 레시피",
+      "published": "2026-10-08",
+      "seconds": 39,
+      "views": 2139823,
+      "views_per_day": 40789
     },
     {
       "id": "0boOzhEy9x4",
@@ -162,8 +192,18 @@
       "channel": "숏똥",
       "published": "2026-11-09",
       "seconds": 28,
-      "views": 765120,
-      "views_per_day": 39065
+      "views": 813319,
+      "views_per_day": 39439
+    },
+    {
+      "id": "PjR7OSYaiOE",
+      "keyword": "중년 건강 습관",
+      "title": "의사들이 매일 실천하라고 강조하는 건강습관 10가지",
+      "channel": "땡큐손머치 스튜디오",
+      "published": "2026-11-29",
+      "seconds": 6,
+      "views": 40784,
+      "views_per_day": 39021
     },
     {
       "id": "-trAfdPoGxI",
@@ -172,8 +212,8 @@
       "channel": "김메추리",
       "published": "2026-11-14",
       "seconds": 13,
-      "views": 565249,
-      "views_per_day": 38992
+      "views": 594479,
+      "views_per_day": 38271
     },
     {
       "id": "Z4Sx1eQQzW8",
@@ -182,18 +222,8 @@
       "channel": "습관주의보",
       "published": "2026-11-11",
       "seconds": 121,
-      "views": 688967,
-      "views_per_day": 38880
-    },
-    {
-      "id": "LorPA5HcKOI",
-      "keyword": "식후 혈당",
-      "title": "식후 졸음과 혈당 걱정 끝! 건강하게 먹는 습관 10 #5060건강 #식습관개선 #shorts",
-      "channel": "1분영감",
-      "published": "2026-11-22",
-      "seconds": 7,
-      "views": 270179,
-      "views_per_day": 38878
+      "views": 702876,
+      "views_per_day": 37473
     },
     {
       "id": "XMoQlRRfEQo",
@@ -202,8 +232,8 @@
       "channel": "인생헤아림",
       "published": "2026-11-15",
       "seconds": 7,
-      "views": 522305,
-      "views_per_day": 37386
+      "views": 542107,
+      "views_per_day": 36123
     },
     {
       "id": "yj1p3JezCTs",
@@ -212,18 +242,8 @@
       "channel": "오늘의 건강명언",
       "published": "2026-10-01",
       "seconds": 6,
-      "views": 2089131,
-      "views_per_day": 35547
-    },
-    {
-      "id": "93IHxexCCZI",
-      "keyword": "당뇨에 좋은 음식",
-      "title": "당뇨 걱정된다면? 아침에 먹기 좋은 음식 4가지! #혈당관리 #건강정보 #건강한집밥톡",
-      "channel": "건강한집밥톡",
-      "published": "2026-11-17",
-      "seconds": 42,
-      "views": 426240,
-      "views_per_day": 35546
+      "views": 2123520,
+      "views_per_day": 35506
     },
     {
       "id": "X2jbOgSZgqU",
@@ -232,28 +252,28 @@
       "channel": "헬씨약사",
       "published": "2026-09-27",
       "seconds": 40,
-      "views": 2204048,
-      "views_per_day": 35324
+      "views": 2216910,
+      "views_per_day": 34950
     },
     {
-      "id": "DKhL41BZdq0",
-      "keyword": "혈관 건강",
-      "title": "뇌로 가는 혈관이 막히면 생기는 일! 뇌혈류 뻥 뚫어주는 기적의 5분 마사지 #뇌혈류개선 #두통 #어지럼증 #이명 #흉쇄유돌근",
-      "channel": "김소형채널H",
-      "published": "2026-10-13",
-      "seconds": 172,
-      "views": 1556716,
-      "views_per_day": 33810
+      "id": "LorPA5HcKOI",
+      "keyword": "식후 혈당",
+      "title": "식후 졸음과 혈당 걱정 끝! 건강하게 먹는 습관 10 #5060건강 #식습관개선 #shorts",
+      "channel": "1분영감",
+      "published": "2026-11-22",
+      "seconds": 7,
+      "views": 273944,
+      "views_per_day": 34303
     },
     {
-      "id": "mPOCY5qH1es",
-      "keyword": "중년 건강 습관",
-      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
-      "channel": "딱중년템",
-      "published": "2026-10-18",
-      "seconds": 24,
-      "views": 1397039,
-      "views_per_day": 33586
+      "id": "93IHxexCCZI",
+      "keyword": "당뇨에 좋은 음식",
+      "title": "당뇨 걱정된다면? 아침에 먹기 좋은 음식 4가지! #혈당관리 #건강정보 #건강한집밥톡",
+      "channel": "건강한집밥톡",
+      "published": "2026-11-17",
+      "seconds": 42,
+      "views": 446812,
+      "views_per_day": 34296
     },
     {
       "id": "_Me9ZGEc-54",
@@ -262,18 +282,28 @@
       "channel": "더살자",
       "published": "2026-10-22",
       "seconds": 42,
-      "views": 1228132,
-      "views_per_day": 32597
+      "views": 1298531,
+      "views_per_day": 33543
     },
     {
-      "id": "9RKQpXBOqHo",
+      "id": "DKhL41BZdq0",
       "keyword": "혈관 건강",
-      "title": "혈관 건강과 암예방까지 한방 지켜주는 꿀맛 반찬! #건강식#표고버섯",
-      "channel": "영건쿡 l 설탕 없는 집밥 연구소",
-      "published": "2026-11-16",
-      "seconds": 67,
-      "views": 404171,
-      "views_per_day": 31983
+      "title": "뇌로 가는 혈관이 막히면 생기는 일! 뇌혈류 뻥 뚫어주는 기적의 5분 마사지 #뇌혈류개선 #두통 #어지럼증 #이명 #흉쇄유돌근",
+      "channel": "김소형채널H",
+      "published": "2026-10-13",
+      "seconds": 172,
+      "views": 1565646,
+      "views_per_day": 33255
+    },
+    {
+      "id": "mPOCY5qH1es",
+      "keyword": "중년 건강 습관",
+      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
+      "channel": "딱중년템",
+      "published": "2026-10-18",
+      "seconds": 24,
+      "views": 1414367,
+      "views_per_day": 33176
     },
     {
       "id": "fRxh4coGZ4I",
@@ -282,38 +312,8 @@
       "channel": "100세 헬스케어",
       "published": "2026-10-16",
       "seconds": 174,
-      "views": 1374411,
-      "views_per_day": 31376
-    },
-    {
-      "id": "_AvO-0SWwfI",
-      "keyword": "혈관 건강",
-      "title": "먹을수록 내 혈관이 좋아해요!",
-      "channel": "쿡언니네 cookunnyne",
-      "published": "2026-11-13",
-      "seconds": 29,
-      "views": 482511,
-      "views_per_day": 30767
-    },
-    {
-      "id": "kFRp9W70D6Y",
-      "keyword": "혈당",
-      "title": "부부를 당뇨환자로 만든 '이 과일' 오늘도 먹었을 겁니다",
-      "channel": "지식의 맛",
-      "published": "2026-11-13",
-      "seconds": 55,
-      "views": 472680,
-      "views_per_day": 29988
-    },
-    {
-      "id": "L_Do1wiMwGc",
-      "keyword": "중년 건강 습관",
-      "title": "60세 이후 반드시 알아야 할 건강의 진실! 결국 습관이 몸을 만듭니다 #건강정보 #생활습관 #건강관리 #시니어건강 #중년건강 #건강상식",
-      "channel": "인생백서TV",
-      "published": "2026-11-24",
-      "seconds": 6,
-      "views": 138259,
-      "views_per_day": 29773
+      "views": 1445903,
+      "views_per_day": 32245
     }
   ],
   "top_by_views": [
@@ -324,8 +324,8 @@
       "channel": "유한양행 와이즈바이옴",
       "published": "2026-09-17",
       "seconds": 16,
-      "views": 5673493,
-      "views_per_day": 77767
+      "views": 5730981,
+      "views_per_day": 77454
     },
     {
       "id": "fm6IkZT9KvI",
@@ -334,8 +334,8 @@
       "channel": "바바라핵팁",
       "published": "2026-11-13",
       "seconds": 164,
-      "views": 3719103,
-      "views_per_day": 234869
+      "views": 3826180,
+      "views_per_day": 226784
     },
     {
       "id": "X2jbOgSZgqU",
@@ -344,8 +344,18 @@
       "channel": "헬씨약사",
       "published": "2026-09-27",
       "seconds": 40,
-      "views": 2204048,
-      "views_per_day": 35324
+      "views": 2216910,
+      "views_per_day": 34950
+    },
+    {
+      "id": "YbqysAt6i3A",
+      "keyword": "혈당",
+      "title": "혈당·체중 관리에 관심 있다면 이것부터 먹어보세요 😳 #건강간식 #식단관리  #레시피",
+      "channel": "맛도리팸 레시피",
+      "published": "2026-10-08",
+      "seconds": 39,
+      "views": 2139823,
+      "views_per_day": 40789
     },
     {
       "id": "yj1p3JezCTs",
@@ -354,8 +364,8 @@
       "channel": "오늘의 건강명언",
       "published": "2026-10-01",
       "seconds": 6,
-      "views": 2089131,
-      "views_per_day": 35547
+      "views": 2123520,
+      "views_per_day": 35506
     },
     {
       "id": "4kejcXVbw04",
@@ -364,8 +374,8 @@
       "channel": "지식 쇼츠",
       "published": "2026-09-01",
       "seconds": 90,
-      "views": 1750210,
-      "views_per_day": 19690
+      "views": 1765198,
+      "views_per_day": 19630
     },
     {
       "id": "SanV2VbPJbs",
@@ -374,8 +384,8 @@
       "channel": "유한양행 와이즈바이옴",
       "published": "2026-09-17",
       "seconds": 11,
-      "views": 1679631,
-      "views_per_day": 23024
+      "views": 1692945,
+      "views_per_day": 22881
     },
     {
       "id": "ab_t5jnZvck",
@@ -384,8 +394,8 @@
       "channel": "김소형채널H",
       "published": "2026-09-03",
       "seconds": 179,
-      "views": 1577381,
-      "views_per_day": 18332
+      "views": 1584374,
+      "views_per_day": 18194
     },
     {
       "id": "DKhL41BZdq0",
@@ -394,8 +404,8 @@
       "channel": "김소형채널H",
       "published": "2026-10-13",
       "seconds": 172,
-      "views": 1556716,
-      "views_per_day": 33810
+      "views": 1565646,
+      "views_per_day": 33255
     },
     {
       "id": "LesbeWev11E",
@@ -404,8 +414,8 @@
       "channel": "김소형채널H",
       "published": "2026-09-01",
       "seconds": 132,
-      "views": 1543722,
-      "views_per_day": 17534
+      "views": 1549474,
+      "views_per_day": 17394
     },
     {
       "id": "3Mzrc1ixKnc",
@@ -414,18 +424,8 @@
       "channel": "Neal K. Shah",
       "published": "2026-10-29",
       "seconds": 139,
-      "views": 1503152,
-      "views_per_day": 49535
-    },
-    {
-      "id": "mPOCY5qH1es",
-      "keyword": "중년 건강 습관",
-      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
-      "channel": "딱중년템",
-      "published": "2026-10-18",
-      "seconds": 24,
-      "views": 1397039,
-      "views_per_day": 33586
+      "views": 1511845,
+      "views_per_day": 48176
     },
     {
       "id": "fRxh4coGZ4I",
@@ -434,8 +434,18 @@
       "channel": "100세 헬스케어",
       "published": "2026-10-16",
       "seconds": 174,
-      "views": 1374411,
-      "views_per_day": 31376
+      "views": 1445903,
+      "views_per_day": 32245
+    },
+    {
+      "id": "mPOCY5qH1es",
+      "keyword": "중년 건강 습관",
+      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
+      "channel": "딱중년템",
+      "published": "2026-10-18",
+      "seconds": 24,
+      "views": 1414367,
+      "views_per_day": 33176
     },
     {
       "id": "_Me9ZGEc-54",
@@ -444,8 +454,8 @@
       "channel": "더살자",
       "published": "2026-10-22",
       "seconds": 42,
-      "views": 1228132,
-      "views_per_day": 32597
+      "views": 1298531,
+      "views_per_day": 33543
     },
     {
       "id": "cuKzJFCM9iE",
@@ -454,8 +464,8 @@
       "channel": "1분동안",
       "published": "2026-10-08",
       "seconds": 47,
-      "views": 1010335,
-      "views_per_day": 19526
+      "views": 1020376,
+      "views_per_day": 19333
     },
     {
       "id": "EqIt5xx_hyk",
@@ -464,8 +474,8 @@
       "channel": "김소형채널H",
       "published": "2026-09-12",
       "seconds": 180,
-      "views": 1008059,
-      "views_per_day": 13084
+      "views": 1013635,
+      "views_per_day": 12982
     },
     {
       "id": "Cn8HRq8ujUE",
@@ -474,28 +484,8 @@
       "channel": "지혜人TV",
       "published": "2026-10-15",
       "seconds": 7,
-      "views": 1007352,
-      "views_per_day": 22594
-    },
-    {
-      "id": "GJvj0o6kod4",
-      "keyword": "혈당",
-      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
-      "channel": "푸드픽",
-      "published": "2026-11-08",
-      "seconds": 7,
-      "views": 950442,
-      "views_per_day": 45870
-    },
-    {
-      "id": "Av7ndJBok3Q",
-      "keyword": "혈당",
-      "title": "당뇨와 뱃살 잡는 혈당 킬러! 절대 끊으면 안 되는 '착한 탄수화물' 3가지 #당뇨식단 #혈당관리 #탄수화물 #식후혈당 #전당뇨",
-      "channel": "김소형채널H",
-      "published": "2026-09-27",
-      "seconds": 156,
-      "views": 946118,
-      "views_per_day": 15249
+      "views": 1009883,
+      "views_per_day": 22136
     },
     {
       "id": "exzOwxztObs",
@@ -504,8 +494,28 @@
       "channel": "조이키토",
       "published": "2026-11-16",
       "seconds": 81,
-      "views": 904842,
-      "views_per_day": 74403
+      "views": 983873,
+      "views_per_day": 74547
+    },
+    {
+      "id": "Av7ndJBok3Q",
+      "keyword": "혈당",
+      "title": "당뇨와 뱃살 잡는 혈당 킬러! 절대 끊으면 안 되는 '착한 탄수화물' 3가지 #당뇨식단 #혈당관리 #탄수화물 #식후혈당 #전당뇨",
+      "channel": "김소형채널H",
+      "published": "2026-09-27",
+      "seconds": 156,
+      "views": 955604,
+      "views_per_day": 15149
+    },
+    {
+      "id": "GJvj0o6kod4",
+      "keyword": "혈당",
+      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
+      "channel": "푸드픽",
+      "published": "2026-11-08",
+      "seconds": 7,
+      "views": 954132,
+      "views_per_day": 43854
     },
     {
       "id": "zlLVBt-kNgY",
@@ -514,8 +524,8 @@
       "channel": "아니,근데",
       "published": "2026-09-14",
       "seconds": 18,
-      "views": 873277,
-      "views_per_day": 11507
+      "views": 873299,
+      "views_per_day": 11352
     },
     {
       "id": "D5V4oA48jac",
@@ -524,8 +534,8 @@
       "channel": "꽉TV",
       "published": "2026-11-18",
       "seconds": 66,
-      "views": 831728,
-      "views_per_day": 75530
+      "views": 838761,
+      "views_per_day": 69615
     },
     {
       "id": "0boOzhEy9x4",
@@ -534,8 +544,8 @@
       "channel": "숏똥",
       "published": "2026-11-09",
       "seconds": 28,
-      "views": 765120,
-      "views_per_day": 39065
+      "views": 813319,
+      "views_per_day": 39439
     },
     {
       "id": "MzAG04ESXGM",
@@ -544,8 +554,8 @@
       "channel": "미르스가든미르의정원tv",
       "published": "2026-09-17",
       "seconds": 18,
-      "views": 757182,
-      "views_per_day": 10478
+      "views": 763225,
+      "views_per_day": 10413
     },
     {
       "id": "Z4Sx1eQQzW8",
@@ -554,18 +564,8 @@
       "channel": "습관주의보",
       "published": "2026-11-11",
       "seconds": 121,
-      "views": 688967,
-      "views_per_day": 38880
-    },
-    {
-      "id": "kIu-Uf_d3IM",
-      "keyword": "당뇨 초기증상",
-      "title": "당뇨 초기 신호 10가지 한 장 정리 #shorts",
-      "channel": "건강하고 행복하게 ",
-      "published": "2026-09-14",
-      "seconds": 7,
-      "views": 672517,
-      "views_per_day": 8872
+      "views": 702876,
+      "views_per_day": 37473
     },
     {
       "id": "8YeIAVLKx4I",
@@ -574,8 +574,8 @@
       "channel": "바바라핵팁",
       "published": "2026-11-19",
       "seconds": 145,
-      "views": 665860,
-      "views_per_day": 67702
+      "views": 687337,
+      "views_per_day": 63222
     },
     {
       "id": "DfQ5kp7fSFU",
@@ -584,28 +584,18 @@
       "channel": "지혜人TV",
       "published": "2026-11-16",
       "seconds": 6,
-      "views": 652021,
-      "views_per_day": 51133
+      "views": 682826,
+      "views_per_day": 49523
     },
     {
-      "id": "6ydsFEqB-bw",
-      "keyword": "혈당",
-      "title": "한의사 딸이 강력 추천해서 선우용여가 챙겨 먹는 혈당 관리차",
-      "channel": "손민수식당",
-      "published": "2026-10-22",
-      "seconds": 30,
-      "views": 588708,
-      "views_per_day": 15505
-    },
-    {
-      "id": "IUIgfBF4_qU",
-      "keyword": "중년 건강 습관",
-      "title": "서울대 의사들이 제발 하라고 강조하는 장수 습관 10가지 #장수습관 #건강습관",
-      "channel": "인생보물창고",
-      "published": "2026-11-23",
+      "id": "kIu-Uf_d3IM",
+      "keyword": "당뇨 초기증상",
+      "title": "당뇨 초기 신호 10가지 한 장 정리 #shorts",
+      "channel": "건강하고 행복하게 ",
+      "published": "2026-09-14",
       "seconds": 7,
-      "views": 565887,
-      "views_per_day": 97153
+      "views": 672519,
+      "views_per_day": 8752
     },
     {
       "id": "-trAfdPoGxI",
@@ -614,8 +604,18 @@
       "channel": "김메추리",
       "published": "2026-11-14",
       "seconds": 13,
-      "views": 565249,
-      "views_per_day": 38992
+      "views": 594479,
+      "views_per_day": 38271
+    },
+    {
+      "id": "6ydsFEqB-bw",
+      "keyword": "혈당",
+      "title": "한의사 딸이 강력 추천해서 선우용여가 챙겨 먹는 혈당 관리차",
+      "channel": "손민수식당",
+      "published": "2026-10-22",
+      "seconds": 30,
+      "views": 589349,
+      "views_per_day": 15110
     }
   ]
 }
