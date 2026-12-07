@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 09:51",
+  "updated": "2026-12-07 10:02",
   "keywords": [
     "혈당",
     "혈당 스파이크",
@@ -16,24 +16,14 @@
   ],
   "hot_by_views_per_day": [
     {
-      "id": "YHvJSHu6BTI",
+      "id": "cABqkN_Wccc",
       "keyword": "혈당",
-      "title": "딸이 이곳만 오면 혈당이 떨어진다는 엄마",
-      "channel": "밈튜브",
-      "published": "2026-11-29",
-      "seconds": 23,
-      "views": 4277003,
-      "views_per_day": 645642
-    },
-    {
-      "id": "L5ZtmAhS-uw",
-      "keyword": "공복혈당",
-      "title": "\"꼭 굶어야 하나요?\"…혈액 검사 전 '금식' 공식 깨졌다｜지금 이 뉴스",
-      "channel": "JTBC News",
-      "published": "2026-12-01",
-      "seconds": 102,
-      "views": 948303,
-      "views_per_day": 197776
+      "title": "아들의 당뇨 판정에 매일이 불안해진 엄마",
+      "channel": "짤시네마",
+      "published": "2026-11-30",
+      "seconds": 56,
+      "views": 1189330,
+      "views_per_day": 180624
     },
     {
       "id": "fm6IkZT9KvI",
@@ -42,8 +32,28 @@
       "channel": "바바라핵팁",
       "published": "2026-11-13",
       "seconds": 164,
-      "views": 4189272,
-      "views_per_day": 183275
+      "views": 4233886,
+      "views_per_day": 177406
+    },
+    {
+      "id": "L5ZtmAhS-uw",
+      "keyword": "공복혈당",
+      "title": "\"꼭 굶어야 하나요?\"…혈액 검사 전 '금식' 공식 깨졌다｜지금 이 뉴스",
+      "channel": "JTBC News",
+      "published": "2026-12-01",
+      "seconds": 102,
+      "views": 954340,
+      "views_per_day": 164471
+    },
+    {
+      "id": "zGQ6pkJIEXE",
+      "keyword": "중년 건강 습관",
+      "title": "#시니어건강 #60대건강 #70대건강 #건강습관 #노후건강 #건강관리 #생활습관70대에도 정정하려면 60대에 꼭 바궈야 할 습관",
+      "channel": "인생 조언",
+      "published": "2026-12-06",
+      "seconds": 6,
+      "views": 120928,
+      "views_per_day": 143101
     },
     {
       "id": "rLUK2AKpoP4",
@@ -52,8 +62,8 @@
       "channel": "루다 테이블 Luda Table",
       "published": "2026-12-02",
       "seconds": 102,
-      "views": 511216,
-      "views_per_day": 146605
+      "views": 551331,
+      "views_per_day": 122663
     },
     {
       "id": "Hx5HIp39vWE",
@@ -62,8 +72,8 @@
       "channel": "바바라핵팁",
       "published": "2026-12-02",
       "seconds": 167,
-      "views": 528509,
-      "views_per_day": 136994
+      "views": 543814,
+      "views_per_day": 111768
     },
     {
       "id": "koYb4uJo05g",
@@ -72,8 +82,8 @@
       "channel": "이승훈의 메디컬 유니버스",
       "published": "2026-12-01",
       "seconds": 155,
-      "views": 523057,
-      "views_per_day": 106525
+      "views": 554184,
+      "views_per_day": 93646
     },
     {
       "id": "nbZMrVEVKfY",
@@ -82,8 +92,8 @@
       "channel": "바바라핵팁",
       "published": "2026-12-01",
       "seconds": 147,
-      "views": 390151,
-      "views_per_day": 80306
+      "views": 460851,
+      "views_per_day": 78564
     },
     {
       "id": "1fm043q84Rw",
@@ -93,7 +103,7 @@
       "published": "2026-09-17",
       "seconds": 16,
       "views": 5773848,
-      "views_per_day": 72193
+      "views_per_day": 71294
     },
     {
       "id": "exzOwxztObs",
@@ -102,8 +112,8 @@
       "channel": "조이키토",
       "published": "2026-11-16",
       "seconds": 81,
-      "views": 1364965,
-      "views_per_day": 71150
+      "views": 1408639,
+      "views_per_day": 69762
     },
     {
       "id": "ho21IUu5oIg",
@@ -112,8 +122,8 @@
       "channel": "건강한집밥톡",
       "published": "2026-12-04",
       "seconds": 42,
-      "views": 127409,
-      "views_per_day": 63245
+      "views": 171730,
+      "views_per_day": 56823
     },
     {
       "id": "6t5ddsUC_c4",
@@ -122,8 +132,8 @@
       "channel": "진시황의 밥상",
       "published": "2026-11-24",
       "seconds": 159,
-      "views": 643787,
-      "views_per_day": 57901
+      "views": 669739,
+      "views_per_day": 55230
     },
     {
       "id": "8YeIAVLKx4I",
@@ -132,8 +142,8 @@
       "channel": "바바라핵팁",
       "published": "2026-11-19",
       "seconds": 145,
-      "views": 829395,
-      "views_per_day": 49198
+      "views": 871645,
+      "views_per_day": 48788
     },
     {
       "id": "DfQ5kp7fSFU",
@@ -142,8 +152,18 @@
       "channel": "지혜人TV",
       "published": "2026-11-16",
       "seconds": 6,
-      "views": 954070,
-      "views_per_day": 48247
+      "views": 1008017,
+      "views_per_day": 48504
+    },
+    {
+      "id": "28MKkQz3S-o",
+      "keyword": "중년 건강 습관",
+      "title": "60 넘어 혈관·혈압 지키려면 당장 바꿔야 할 습관 #건강정보 #시니어건강 #혈관건강 #혈압관리 #생활습관 #건강습관 #노후건강 #중년건강",
+      "channel": "인생 조언",
+      "published": "2026-12-06",
+      "seconds": 5,
+      "views": 42888,
+      "views_per_day": 47811
     },
     {
       "id": "D5V4oA48jac",
@@ -152,28 +172,8 @@
       "channel": "꽉TV",
       "published": "2026-11-18",
       "seconds": 66,
-      "views": 863851,
-      "views_per_day": 47899
-    },
-    {
-      "id": "Am5uasbbtrE",
-      "keyword": "혈당 스파이크",
-      "title": "아침 믹스커피 드시죠? — 혈당 잡는 아침 12가지",
-      "channel": "경제톡",
-      "published": "2026-12-03",
-      "seconds": 6,
-      "views": 116409,
-      "views_per_day": 43757
-    },
-    {
-      "id": "3Mzrc1ixKnc",
-      "keyword": "인슐린 저항성",
-      "title": "The REAL cause of HIGH blood pressure (It’s NOT salt)",
-      "channel": "Neal K. Shah",
-      "published": "2026-10-29",
-      "seconds": 139,
-      "views": 1594342,
-      "views_per_day": 42666
+      "views": 876279,
+      "views_per_day": 46017
     },
     {
       "id": "0boOzhEy9x4",
@@ -182,28 +182,28 @@
       "channel": "숏똥",
       "published": "2026-11-09",
       "seconds": 28,
-      "views": 1109735,
-      "views_per_day": 41706
+      "views": 1186012,
+      "views_per_day": 42946
     },
     {
-      "id": "wk_qCckgBQk",
+      "id": "3Mzrc1ixKnc",
+      "keyword": "인슐린 저항성",
+      "title": "The REAL cause of HIGH blood pressure (It’s NOT salt)",
+      "channel": "Neal K. Shah",
+      "published": "2026-10-29",
+      "seconds": 139,
+      "views": 1610555,
+      "views_per_day": 41968
+    },
+    {
+      "id": "UmnnS1Ai8y0",
       "keyword": "혈관 건강",
-      "title": "내 장기 수명 싹 깎아먹는 최악의 습관 12가지 #건강정보 #건강습관",
-      "channel": "시니어노후준비",
-      "published": "2026-11-28",
-      "seconds": 10,
-      "views": 297498,
-      "views_per_day": 41582
-    },
-    {
-      "id": "062VAvKSjuc",
-      "keyword": "혈당 스파이크",
-      "title": "브라질 간식 먹은 남준 혈당 스파이크 왔다 ㅋㅋ #BTS #방탄소년단",
-      "channel": "예능타임",
-      "published": "2026-12-04",
-      "seconds": 21,
-      "views": 64305,
-      "views_per_day": 38738
+      "title": "혈관 안이 난리가 납니다 #이승훈 #뇌경색",
+      "channel": "이승훈의 메디컬 유니버스",
+      "published": "2026-12-03",
+      "seconds": 94,
+      "views": 161971,
+      "views_per_day": 41344
     },
     {
       "id": "Kzm9UdOONak",
@@ -212,8 +212,18 @@
       "channel": "엄마TV",
       "published": "2026-11-18",
       "seconds": 8,
-      "views": 673720,
-      "views_per_day": 38330
+      "views": 719392,
+      "views_per_day": 38709
+    },
+    {
+      "id": "wk_qCckgBQk",
+      "keyword": "혈관 건강",
+      "title": "내 장기 수명 싹 깎아먹는 최악의 습관 12가지 #건강정보 #건강습관",
+      "channel": "시니어노후준비",
+      "published": "2026-11-28",
+      "seconds": 10,
+      "views": 311563,
+      "views_per_day": 38171
     },
     {
       "id": "YbqysAt6i3A",
@@ -222,8 +232,8 @@
       "channel": "맛도리팸 레시피",
       "published": "2026-10-08",
       "seconds": 39,
-      "views": 2210064,
-      "views_per_day": 37813
+      "views": 2224560,
+      "views_per_day": 37416
     },
     {
       "id": "cT2hJw1cA7I",
@@ -232,8 +242,8 @@
       "channel": "인생보물창고",
       "published": "2026-11-25",
       "seconds": 118,
-      "views": 381532,
-      "views_per_day": 36468
+      "views": 416781,
+      "views_per_day": 36337
     },
     {
       "id": "XMoQlRRfEQo",
@@ -242,28 +252,8 @@
       "channel": "인생헤아림",
       "published": "2026-11-15",
       "seconds": 7,
-      "views": 749873,
-      "views_per_day": 35719
-    },
-    {
-      "id": "fRxh4coGZ4I",
-      "keyword": "혈관 건강",
-      "title": "혈관 건강 지키면서 근육 늘리는 50대 맞춤 고단백 식품 추천!",
-      "channel": "100세 헬스케어",
-      "published": "2026-10-16",
-      "seconds": 174,
-      "views": 1784351,
-      "views_per_day": 35106
-    },
-    {
-      "id": "GJvj0o6kod4",
-      "keyword": "혈당",
-      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
-      "channel": "푸드픽",
-      "published": "2026-11-08",
-      "seconds": 7,
-      "views": 970620,
-      "views_per_day": 34985
+      "views": 793052,
+      "views_per_day": 36046
     },
     {
       "id": "-trAfdPoGxI",
@@ -272,18 +262,38 @@
       "channel": "김메추리",
       "published": "2026-11-14",
       "seconds": 13,
-      "views": 723066,
-      "views_per_day": 33600
+      "views": 797335,
+      "views_per_day": 35394
     },
     {
-      "id": "Mq-KLznXzvs",
+      "id": "fRxh4coGZ4I",
+      "keyword": "혈관 건강",
+      "title": "혈관 건강 지키면서 근육 늘리는 50대 맞춤 고단백 식품 추천!",
+      "channel": "100세 헬스케어",
+      "published": "2026-10-16",
+      "seconds": 174,
+      "views": 1821609,
+      "views_per_day": 35143
+    },
+    {
+      "id": "Am5uasbbtrE",
+      "keyword": "혈당 스파이크",
+      "title": "아침 믹스커피 드시죠? — 혈당 잡는 아침 12가지",
+      "channel": "경제톡",
+      "published": "2026-12-03",
+      "seconds": 6,
+      "views": 124236,
+      "views_per_day": 33870
+    },
+    {
+      "id": "GJvj0o6kod4",
       "keyword": "혈당",
-      "title": "밥 먹고 바로 마시는 커피, 췌장 다 망가집니다! 혈당·콜레스테롤 잡는 똑똑한 식후 커피 섭취법 3가지 #커피 #혈당관리 #당뇨 #혈당스파이크 #식후커피",
-      "channel": "김소형채널H",
-      "published": "2026-11-18",
-      "seconds": 128,
-      "views": 571775,
-      "views_per_day": 33496
+      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
+      "channel": "푸드픽",
+      "published": "2026-11-08",
+      "seconds": 7,
+      "views": 973399,
+      "views_per_day": 33856
     },
     {
       "id": "_Me9ZGEc-54",
@@ -292,28 +302,18 @@
       "channel": "더살자",
       "published": "2026-10-22",
       "seconds": 42,
-      "views": 1488152,
-      "views_per_day": 33293
+      "views": 1534055,
+      "views_per_day": 33563
     },
     {
-      "id": "yj1p3JezCTs",
-      "keyword": "혈관 건강",
-      "title": "#혈관건강#혈액순환#시니어운동#건강운동#건강정보##건강#명언#지혜#습관#노후#노년#중년#행복#힐링#마음#생활#장수#몸#방법#인생#삶#50대#60대#70대#보약#",
-      "channel": "오늘의 건강명언",
-      "published": "2026-10-01",
-      "seconds": 6,
-      "views": 2181546,
-      "views_per_day": 33157
-    },
-    {
-      "id": "X2jbOgSZgqU",
+      "id": "93IHxexCCZI",
       "keyword": "혈당",
-      "title": "\"진짜\" 검은콩 두유 고르는 법",
-      "channel": "헬씨약사",
-      "published": "2026-09-27",
-      "seconds": 40,
-      "views": 2294228,
-      "views_per_day": 33050
+      "title": "당뇨 걱정된다면? 아침에 먹기 좋은 음식 4가지! #혈당관리 #건강정보 #건강한집밥톡",
+      "channel": "건강한집밥톡",
+      "published": "2026-11-17",
+      "seconds": 42,
+      "views": 659662,
+      "views_per_day": 32947
     }
   ],
   "top_by_views": [
@@ -325,17 +325,7 @@
       "published": "2026-09-17",
       "seconds": 16,
       "views": 5773848,
-      "views_per_day": 72193
-    },
-    {
-      "id": "YHvJSHu6BTI",
-      "keyword": "혈당",
-      "title": "딸이 이곳만 오면 혈당이 떨어진다는 엄마",
-      "channel": "밈튜브",
-      "published": "2026-11-29",
-      "seconds": 23,
-      "views": 4277003,
-      "views_per_day": 645642
+      "views_per_day": 71294
     },
     {
       "id": "fm6IkZT9KvI",
@@ -344,8 +334,8 @@
       "channel": "바바라핵팁",
       "published": "2026-11-13",
       "seconds": 164,
-      "views": 4189272,
-      "views_per_day": 183275
+      "views": 4233886,
+      "views_per_day": 177406
     },
     {
       "id": "X2jbOgSZgqU",
@@ -354,8 +344,8 @@
       "channel": "헬씨약사",
       "published": "2026-09-27",
       "seconds": 40,
-      "views": 2294228,
-      "views_per_day": 33050
+      "views": 2307469,
+      "views_per_day": 32765
     },
     {
       "id": "YbqysAt6i3A",
@@ -364,8 +354,8 @@
       "channel": "맛도리팸 레시피",
       "published": "2026-10-08",
       "seconds": 39,
-      "views": 2210064,
-      "views_per_day": 37813
+      "views": 2224560,
+      "views_per_day": 37416
     },
     {
       "id": "yj1p3JezCTs",
@@ -374,8 +364,8 @@
       "channel": "오늘의 건강명언",
       "published": "2026-10-01",
       "seconds": 6,
-      "views": 2181546,
-      "views_per_day": 33157
+      "views": 2182427,
+      "views_per_day": 32670
     },
     {
       "id": "fRxh4coGZ4I",
@@ -384,18 +374,8 @@
       "channel": "100세 헬스케어",
       "published": "2026-10-16",
       "seconds": 174,
-      "views": 1784351,
-      "views_per_day": 35106
-    },
-    {
-      "id": "SanV2VbPJbs",
-      "keyword": "혈당",
-      "title": "대한민국 1등 혈당유산균, 매일 혈당 관리엔 당큐락",
-      "channel": "유한양행 와이즈바이옴",
-      "published": "2026-09-17",
-      "seconds": 11,
-      "views": 1704285,
-      "views_per_day": 21310
+      "views": 1821609,
+      "views_per_day": 35143
     },
     {
       "id": "DKhL41BZdq0",
@@ -404,8 +384,8 @@
       "channel": "김소형채널H",
       "published": "2026-10-13",
       "seconds": 172,
-      "views": 1611809,
-      "views_per_day": 30373
+      "views": 1620578,
+      "views_per_day": 29969
     },
     {
       "id": "3Mzrc1ixKnc",
@@ -414,18 +394,8 @@
       "channel": "Neal K. Shah",
       "published": "2026-10-29",
       "seconds": 139,
-      "views": 1594342,
-      "views_per_day": 42666
-    },
-    {
-      "id": "mPOCY5qH1es",
-      "keyword": "중년 건강 습관",
-      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
-      "channel": "딱중년템",
-      "published": "2026-10-18",
-      "seconds": 24,
-      "views": 1499593,
-      "views_per_day": 30844
+      "views": 1610555,
+      "views_per_day": 41968
     },
     {
       "id": "_Me9ZGEc-54",
@@ -434,8 +404,18 @@
       "channel": "더살자",
       "published": "2026-10-22",
       "seconds": 42,
-      "views": 1488152,
-      "views_per_day": 33293
+      "views": 1534055,
+      "views_per_day": 33563
+    },
+    {
+      "id": "mPOCY5qH1es",
+      "keyword": "중년 건강 습관",
+      "title": "함익병원장이 말하는 당장 바꿔야 하는 습관 #함익병 #중년건강 #4060공감",
+      "channel": "딱중년템",
+      "published": "2026-10-18",
+      "seconds": 24,
+      "views": 1515632,
+      "views_per_day": 30541
     },
     {
       "id": "exzOwxztObs",
@@ -444,8 +424,18 @@
       "channel": "조이키토",
       "published": "2026-11-16",
       "seconds": 81,
-      "views": 1364965,
-      "views_per_day": 71150
+      "views": 1408639,
+      "views_per_day": 69762
+    },
+    {
+      "id": "cABqkN_Wccc",
+      "keyword": "혈당",
+      "title": "아들의 당뇨 판정에 매일이 불안해진 엄마",
+      "channel": "짤시네마",
+      "published": "2026-11-30",
+      "seconds": 56,
+      "views": 1189330,
+      "views_per_day": 180624
     },
     {
       "id": "0boOzhEy9x4",
@@ -454,8 +444,8 @@
       "channel": "숏똥",
       "published": "2026-11-09",
       "seconds": 28,
-      "views": 1109735,
-      "views_per_day": 41706
+      "views": 1186012,
+      "views_per_day": 42946
     },
     {
       "id": "cuKzJFCM9iE",
@@ -464,8 +454,8 @@
       "channel": "1분동안",
       "published": "2026-10-08",
       "seconds": 47,
-      "views": 1101954,
-      "views_per_day": 18751
+      "views": 1110980,
+      "views_per_day": 18586
     },
     {
       "id": "EqIt5xx_hyk",
@@ -474,8 +464,8 @@
       "channel": "김소형채널H",
       "published": "2026-09-12",
       "seconds": 180,
-      "views": 1041754,
-      "views_per_day": 12392
+      "views": 1044406,
+      "views_per_day": 12276
     },
     {
       "id": "Cn8HRq8ujUE",
@@ -484,28 +474,8 @@
       "channel": "지혜人TV",
       "published": "2026-10-15",
       "seconds": 7,
-      "views": 1022643,
-      "views_per_day": 19816
-    },
-    {
-      "id": "Av7ndJBok3Q",
-      "keyword": "혈당",
-      "title": "당뇨와 뱃살 잡는 혈당 킬러! 절대 끊으면 안 되는 '착한 탄수화물' 3가지 #당뇨식단 #혈당관리 #탄수화물 #식후혈당 #전당뇨",
-      "channel": "김소형채널H",
-      "published": "2026-09-27",
-      "seconds": 156,
-      "views": 991792,
-      "views_per_day": 14360
-    },
-    {
-      "id": "GJvj0o6kod4",
-      "keyword": "혈당",
-      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
-      "channel": "푸드픽",
-      "published": "2026-11-08",
-      "seconds": 7,
-      "views": 970620,
-      "views_per_day": 34985
+      "views": 1024427,
+      "views_per_day": 19470
     },
     {
       "id": "DfQ5kp7fSFU",
@@ -514,8 +484,28 @@
       "channel": "지혜人TV",
       "published": "2026-11-16",
       "seconds": 6,
-      "views": 954070,
-      "views_per_day": 48247
+      "views": 1008017,
+      "views_per_day": 48504
+    },
+    {
+      "id": "Av7ndJBok3Q",
+      "keyword": "혈당",
+      "title": "당뇨와 뱃살 잡는 혈당 킬러! 절대 끊으면 안 되는 '착한 탄수화물' 3가지 #당뇨식단 #혈당관리 #탄수화물 #식후혈당 #전당뇨",
+      "channel": "김소형채널H",
+      "published": "2026-09-27",
+      "seconds": 156,
+      "views": 996346,
+      "views_per_day": 14218
+    },
+    {
+      "id": "GJvj0o6kod4",
+      "keyword": "혈당",
+      "title": "혈당 덜 오르게 먹는 법 10가지 #shorts",
+      "channel": "푸드픽",
+      "published": "2026-11-08",
+      "seconds": 7,
+      "views": 973399,
+      "views_per_day": 33856
     },
     {
       "id": "L5ZtmAhS-uw",
@@ -524,18 +514,8 @@
       "channel": "JTBC News",
       "published": "2026-12-01",
       "seconds": 102,
-      "views": 948303,
-      "views_per_day": 197776
-    },
-    {
-      "id": "zlLVBt-kNgY",
-      "keyword": "혈당 스파이크",
-      "title": "모유 독점한 외동고양이의 최후 (혈당스파이크옴)",
-      "channel": "아니,근데",
-      "published": "2026-09-14",
-      "seconds": 18,
-      "views": 873378,
-      "views_per_day": 10534
+      "views": 954340,
+      "views_per_day": 164471
     },
     {
       "id": "D5V4oA48jac",
@@ -544,8 +524,18 @@
       "channel": "꽉TV",
       "published": "2026-11-18",
       "seconds": 66,
-      "views": 863851,
-      "views_per_day": 47899
+      "views": 876279,
+      "views_per_day": 46017
+    },
+    {
+      "id": "zlLVBt-kNgY",
+      "keyword": "혈당 스파이크",
+      "title": "모유 독점한 외동고양이의 최후 (혈당스파이크옴)",
+      "channel": "아니,근데",
+      "published": "2026-09-14",
+      "seconds": 18,
+      "views": 873392,
+      "views_per_day": 10407
     },
     {
       "id": "8YeIAVLKx4I",
@@ -554,28 +544,8 @@
       "channel": "바바라핵팁",
       "published": "2026-11-19",
       "seconds": 145,
-      "views": 829395,
-      "views_per_day": 49198
-    },
-    {
-      "id": "Z4Sx1eQQzW8",
-      "keyword": "혈당",
-      "title": "당뇨 막아주는 최고의 아침 식사 4가지",
-      "channel": "습관주의보",
-      "published": "2026-11-11",
-      "seconds": 121,
-      "views": 763305,
-      "views_per_day": 30849
-    },
-    {
-      "id": "XMoQlRRfEQo",
-      "keyword": "중년 건강 습관",
-      "title": "중년의 필수 자기관리  #중년건강, #자기관리, #건강습관, #노년준비, #활기찬중년",
-      "channel": "인생헤아림",
-      "published": "2026-11-15",
-      "seconds": 7,
-      "views": 749873,
-      "views_per_day": 35719
+      "views": 871645,
+      "views_per_day": 48788
     },
     {
       "id": "-trAfdPoGxI",
@@ -584,18 +554,28 @@
       "channel": "김메추리",
       "published": "2026-11-14",
       "seconds": 13,
-      "views": 723066,
-      "views_per_day": 33600
+      "views": 797335,
+      "views_per_day": 35394
     },
     {
-      "id": "G1JPfWSkn50",
+      "id": "XMoQlRRfEQo",
+      "keyword": "중년 건강 습관",
+      "title": "중년의 필수 자기관리  #중년건강, #자기관리, #건강습관, #노년준비, #활기찬중년",
+      "channel": "인생헤아림",
+      "published": "2026-11-15",
+      "seconds": 7,
+      "views": 793052,
+      "views_per_day": 36046
+    },
+    {
+      "id": "Z4Sx1eQQzW8",
       "keyword": "혈당",
-      "title": "당뇨·혈당 고민이시라면 사과 대신 '이 과일' 드세요! 혈당지수가 사과 보다 낮은 외의과일 4가지! #저혈당과일 #혈당관리 #당뇨과일 #혈당스파이크#딸기효능#자두효능 #혈당낮추는법",
-      "channel": "100세 헬스케어",
-      "published": "2026-10-09",
-      "seconds": 162,
-      "views": 677204,
-      "views_per_day": 11711
+      "title": "당뇨 막아주는 최고의 아침 식사 4가지",
+      "channel": "습관주의보",
+      "published": "2026-11-11",
+      "seconds": 121,
+      "views": 770315,
+      "views_per_day": 29914
     },
     {
       "id": "Kzm9UdOONak",
@@ -604,8 +584,18 @@
       "channel": "엄마TV",
       "published": "2026-11-18",
       "seconds": 8,
-      "views": 673720,
-      "views_per_day": 38330
+      "views": 719392,
+      "views_per_day": 38709
+    },
+    {
+      "id": "G1JPfWSkn50",
+      "keyword": "혈당",
+      "title": "당뇨·혈당 고민이시라면 사과 대신 '이 과일' 드세요! 혈당지수가 사과 보다 낮은 외의과일 4가지! #저혈당과일 #혈당관리 #당뇨과일 #혈당스파이크#딸기효능#자두효능 #혈당낮추는법",
+      "channel": "100세 헬스케어",
+      "published": "2026-10-09",
+      "seconds": 162,
+      "views": 686931,
+      "views_per_day": 11676
     },
     {
       "id": "kIu-Uf_d3IM",
@@ -614,8 +604,18 @@
       "channel": "건강하고 행복하게 ",
       "published": "2026-09-14",
       "seconds": 7,
-      "views": 672565,
-      "views_per_day": 8120
+      "views": 672571,
+      "views_per_day": 8023
+    },
+    {
+      "id": "6t5ddsUC_c4",
+      "keyword": "혈관 건강",
+      "title": "혈관 청소해 주는 한국 반찬 3가지 #시니어건강 #건강정보",
+      "channel": "진시황의 밥상",
+      "published": "2026-11-24",
+      "seconds": 159,
+      "views": 669739,
+      "views_per_day": 55230
     }
   ]
 }
